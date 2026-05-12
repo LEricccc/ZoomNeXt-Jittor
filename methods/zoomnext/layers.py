@@ -161,7 +161,9 @@ class MHSIU(nn.Module):
         tgt_size = m.shape[2:]
 
         l = self.conv_l_pre(l)
-        l = F.adaptive_max_pool2d(l, tgt_size) + F.adaptive_avg_pool2d(l, tgt_size)
+        # l = F.adaptive_max_pool2d(l, tgt_size) + F.adaptive_avg_pool2d(l, tgt_size)
+        # 换成对称的插值：
+        l = F.interpolate(l, size=tgt_size, mode='bilinear', align_corners=False)
         s = self.conv_s_pre(s)
         s = resize_to(s, tgt_hw=m.shape[2:])
 

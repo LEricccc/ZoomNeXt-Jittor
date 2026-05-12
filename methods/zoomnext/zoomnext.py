@@ -93,12 +93,12 @@ class RN50_ZoomNeXt(_ZoomNeXt_Base):
         self.encoder = timm.create_model(
             model_name="resnet50", features_only=True, out_indices=range(5), pretrained=False
         )
-        if pretrained:
-            params = torch.hub.load_state_dict_from_url(
-                url="https://github.com/lartpang/Archieve/releases/download/pretrained-model/resnet50-timm.pth",
-                map_location="cpu",
-            )
-            self.encoder.load_state_dict(params, strict=False)
+        # if pretrained:
+        #     params = torch.hub.load_state_dict_from_url(
+        #         url="https://github.com/lartpang/Archieve/releases/download/pretrained-model/resnet50-timm.pth",
+        #         map_location="cpu",
+        #     )
+        #     self.encoder.load_state_dict(params, strict=False)
 
         self.tra_5 = SimpleASPP(in_dim=2048, out_dim=mid_dim)
         self.siu_5 = MHSIU(mid_dim, siu_groups)

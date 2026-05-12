@@ -1,0 +1,17 @@
+COD10K_Train:
+  root: /hy-tmp/COD10K
+  image:
+    path: Imgs
+    suffix: .jpg
+  mask:
+    path: GT
+    suffix: .png
+
+COD10K_Test:
+  root: /hy-tmp/CAMO
+  image:
+    path: Imgs
+    suffix: .jpg
+  mask:
+    path: GT
+    suffix: .png 
