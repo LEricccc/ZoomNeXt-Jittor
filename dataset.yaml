@@ -1,5 +1,5 @@
 COD10K_Train:
-  root: /hy-tmp/COD10K
+  root: /hy-tmp/TrainDataset
   image:
     path: Imgs
     suffix: .jpg

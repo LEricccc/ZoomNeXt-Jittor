@@ -8,9 +8,9 @@ def main():
     # ==========================================
     # 1. 配置路径 (请确保与你的实际路径一致)
     # ==========================================
-    gt_dir = "./mini_data/test/GT"
+    gt_dir = "/hy-tmp/CAMO/GT"
     # 这里指向你 Jittor 跑出来的预测图文件夹
-    pred_dir = "./outputs/predictions_pytorch/COD10K_Test"
+    pred_dir = "./outputs/predictions/COD10K_Test_all"
     # pred_dir = "./outputs/predictions/COD10K_Test"
 
     print(f"=> 正在加载 Ground Truth 目录: {gt_dir}")

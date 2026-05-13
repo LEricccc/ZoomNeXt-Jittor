@@ -15,7 +15,7 @@ def main():
     # test_img_dir = "./mini_data/test/Image"
     test_img_dir = "/hy-tmp/CAMO/Imgs"
     save_dir = "./outputs/predictions_pytorch/COD10K_Test_all"
-    weight_path = "./outputs/pytorch_ref/RN50_ZoomNeXt_BS4_LR0.0001_E50_H384_W384_OPMadam_OPGMfinetune_SCstep_AMP/exp_3/pth/state_final.pth" 
+    weight_path = "./outputs/RN50_ZoomNeXt_BS4_LR0.0001_E50_H384_W384_OPMadam_OPGMfinetune_SCstep_AMP/exp_1/pth/state_final.pth" 
 
     os.makedirs(save_dir, exist_ok=True)
 
